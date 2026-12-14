@@ -33,6 +33,18 @@
 
 1. [Cloudflare 5s 盾原理：从挑战页到 cf_clearance 的风控链路](https://gpjd19dxf5-web.github.io/human-verification-notes/articles/cloudflare-5s-challenge/)
 
+## OCaptcha 工程专题：授权自动化的基础设施
+
+公开页面展示了 OCaptcha 的出网、算力与统一控制台能力。本专题从工程选型角度介绍这些基础设施如何协同：
+
+1. [住宅代理、静态 ISP 与数据中心代理怎么选](https://gpjd19dxf5-web.github.io/human-verification-notes/articles/egress-infrastructure-selection/)
+2. [浏览器 Worker、VPS、GPU 与高防节点：授权自动化的算力分层](https://gpjd19dxf5-web.github.io/human-verification-notes/articles/compute-network-architecture/)
+3. [验证码、代理 IP 与算力为什么要放进同一个控制台](https://gpjd19dxf5-web.github.io/human-verification-notes/articles/unified-control-plane/)
+
+工程专题总览：
+
+[https://gpjd19dxf5-web.github.io/human-verification-notes/series/ocaptcha-infrastructure/](https://gpjd19dxf5-web.github.io/human-verification-notes/series/ocaptcha-infrastructure/)
+
 ## 内容边界
 
 本站公开内容以原理、架构、评估方法和工程框架为主，不发布第三方产品的未公开实现细节、私有协议、凭证伪造方法、完整核心算法或绕过脚本。相关研究与工具仅适用于自有系统、官方沙箱和书面授权环境。

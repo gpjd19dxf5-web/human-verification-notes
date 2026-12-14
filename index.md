@@ -22,7 +22,7 @@ permalink: /
 
 FunCaptcha 图像挑战与协议工程是本站的公共理论底座：先理解视觉任务如何建模，再理解模型如何工程化，最后把它接入一条可校验的协议链路。
 
-<div class="article-grid">
+<div class="article-grid three">
   <a class="article-card" href="{{ '/articles/funcaptcha-image-modeling/' | relative_url }}">
     <span class="article-index">理论 01</span>
     <h2>问题建模、题型分类与数据工程</h2>
@@ -49,7 +49,7 @@ FunCaptcha 图像挑战与协议工程是本站的公共理论底座：先理解
 
 ## 平台专题：顶象人机验证
 
-<div class="article-grid">
+<div class="article-grid three">
   <a class="article-card" href="{{ '/articles/system-architecture-and-protocol/' | relative_url }}">
     <span class="article-index">顶象 01</span>
     <h2>系统架构与协议链路拆解</h2>
@@ -83,12 +83,41 @@ FunCaptcha 图像挑战与协议工程是本站的公共理论底座：先理解
   </a>
 </div>
 
+## OCaptcha 工程专题
+
+<div class="article-grid three">
+  <a class="article-card" href="{{ '/articles/egress-infrastructure-selection/' | relative_url }}">
+    <span class="article-index">出网 01</span>
+    <h2>住宅、ISP 与数据中心代理怎么选</h2>
+    <p>身份稳定性、地区覆盖、会话长度、风控上下文与成本模型的选型框架。</p>
+    <span class="article-link">开始阅读 →</span>
+  </a>
+
+  <a class="article-card" href="{{ '/articles/compute-network-architecture/' | relative_url }}">
+    <span class="article-index">算力 02</span>
+    <h2>浏览器 Worker、VPS、GPU 与高防节点</h2>
+    <p>从接入层、编排层、执行层到推理层的算力架构。</p>
+    <span class="article-link">开始阅读 →</span>
+  </a>
+
+  <a class="article-card" href="{{ '/articles/unified-control-plane/' | relative_url }}">
+    <span class="article-index">控制面 03</span>
+    <h2>验证码、代理 IP 与算力为什么要统一</h2>
+    <p>让任务、适配器、资源池、计费与审计进入同一个控制平面。</p>
+    <span class="article-link">开始阅读 →</span>
+  </a>
+</div>
+
+[查看 OCaptcha 工程专题总览]({{ '/series/ocaptcha-infrastructure/' | relative_url }})
+
 ## 适合谁阅读
 
 - 正在设计登录、注册、支付、营销和内容安全链路的架构师；
 - 需要评估第三方人机验证组件质量的后端与平台工程师；
 - 研究风控模型、误伤率和可观测性的算法工程师；
 - 需要理解 Cloudflare 边缘风控、TLS 指纹与合规访问边界的爬虫开发者；
+- 需要选择住宅、ISP、数据中心出口的网络与自动化团队；
+- 需要部署 VPS、GPU、高防和托管运维的平台团队；
 - 在授权范围内开展安全评估的红队与安全工程团队。
 
 ## 进阶内容
